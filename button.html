@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Color Change Button</title>
+    <style>
+        button {
+            background-color: blue;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <button id="myButton" onclick="changeColor()">
+        Click Me
+    </button>
+
+    <script>
+        function changeColor() {
+            document.getElementById("myButton").style.backgroundColor = "green";
+        }
+    </script>
+
+</body>
+</html>
